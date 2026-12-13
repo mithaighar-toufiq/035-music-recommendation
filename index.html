@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#035 Music Recommendation</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="58" height="58" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#18100b" stroke="#e4572e" stroke-width="3"/><circle cx="32" cy="32" r="17" fill="none" stroke="#5c4633" stroke-width="2"/><circle cx="32" cy="32" r="9" fill="#e4572e"/><circle cx="32" cy="32" r="2.6" fill="#fdf3e7"/></svg>
+<div><span class="tag">#035 · Intermediate</span><h1>Music Recommendation</h1><div>Tell it your mood — it scores a sample catalogue and explains every pick.</div></div></header>
+<main>
+<section class="panel"><h2>Your taste</h2>
+<div class="row"><button class="preset" data-preset="workout">Workout</button>
+<button class="preset" data-preset="study">Study focus</button>
+<button class="preset" data-preset="chill">Chill evening</button>
+<button class="preset" data-preset="party">Party</button></div>
+<label>Energy <span class="val" id="vEnergy"></span><input type="range" id="energy" min="0" max="100" value="60"></label>
+<label>Mood (sad to happy) <span class="val" id="vMood"></span><input type="range" id="mood" min="0" max="100" value="65"></label>
+<label>Tempo (slow to fast) <span class="val" id="vTempo"></span><input type="range" id="tempo" min="0" max="100" value="55"></label>
+<label>Acoustic vs Electronic <span class="val" id="vAcoustic"></span><input type="range" id="acoustic" min="0" max="100" value="40"></label>
+<label>Genres you like (pick any)</label><div class="genres" id="genres"></div>
+<label><input type="checkbox" id="instrumental"> Instrumental only</label>
+<button class="act" id="goBtn">Recommend for me</button>
+<p id="msg" role="alert"></p>
+<p><small>Catalogue: 24 invented sample tracks. Scoring is real (weighted feature distance + genre match + your like/dislike feedback), the songs are not.</small></p>
+</section>
+<section><h2 style="margin-top:4px">Your top picks</h2><div id="results"><p class="empty">Set your taste and press “Recommend for me”.</p></div></section>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
